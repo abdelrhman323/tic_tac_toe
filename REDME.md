@@ -1,0 +1,2 @@
+# tic_tac_toe
+This is a simple trial to make an exiting game with python using string datatype and lists using single function principal to make every single functionality splited in a separate scope to make the code flow more robust .. readable and easy in debugging for any issue 
